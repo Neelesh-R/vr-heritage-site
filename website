@@ -1,0 +1,16 @@
+heritage-ar/
+│ index.html
+│ site.html            ← template for each site (or dynamic with JS)
+│ css/
+│   styles.css
+│ js/
+│   app.js
+│   sw.js             ← service worker (cache + offline)
+│ assets/
+│   models/
+│     konark.glb
+│   images/
+│     konark-360.jpg
+│   audio/
+│     konark-en.mp3
+│ manifest.json
